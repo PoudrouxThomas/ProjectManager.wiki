@@ -1,8 +1,8 @@
-ProjectManager is a demo project that I made to train my Symfony skills.
+ProjectManager is a demo project that I created to enhance my Symfony skills.
 
-This project was focused on back-end development, and front-end is voluntarily basic, since it was not the goal of this project.
+This project primarily emphasizes back-end development, and the front-end intentionally remains basic as it is not the primary focus of this project.
 
-This project uses Symfony 6, twig and tailwind.
+The technologies utilized in this project include Symfony 6, Twig, and Tailwind.
 
 Summary :
 - [Datas](Datas)
