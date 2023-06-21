@@ -1,4 +1,4 @@
-ProjectManager is a demo project that I used to train my Symfony skills.
+ProjectManager is a demo project that I made to train my Symfony skills.
 
 This project uses Symfony 6, twig and tailwind.
 
